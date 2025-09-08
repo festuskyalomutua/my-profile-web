@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dev Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1 class="logo">FESTUS KYALO</h1>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </label>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#interests">Interests</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero-section" class="hero">
+            <div class="container hero-content">
+                <img src="profile photo.jpg" alt="profile photo" class="profile-photo">
+                <p class="greeting">Hello, I'm</p>
+                <h2>Festus Kyalo</h2>
+                <p class="tagline">A <span>Creative Developer</span> passionate about crafting engaging web experiences.</p>
+                <a href="#projects" class="btn btn-primary">Discover My Work</a>
+            </div>
+        </section>
+
+        <section id="about" class="section-padded">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <p>I am Festus Kyalo, a dedicated web developer with a relentless drive for creating intuitive and aesthetically pleasing digital solutions. My journey began with a deep fascination for the intersection of design and functionality, leading me to explore various facets of web technologies.</p>
+                    <p>I specialize in front-end development,crafting interactive web applications. My approach emphasizes clean code, user-centric design, and continuous learning to stay ahead in this dynamic industry. Outside of coding, I'm often experimenting with generative art, exploring urban photography and playing competitive chess, which fuels my creative problem-solving skills.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section-padded bg-dark">
+            <div class="container">
+                <h2 class="section-title text-light">My Toolkit</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">HTML & CSS</div>
+                    <div class="skill-item">PHP</div>
+                    <div class="skill-item">JavaScript</div>
+                    <div class="skill-item">Responsive Design</div>
+                    <div class="skill-item">Git & Version Control</div>
+                    <div class="skill-item">Python Programming</div>
+                    <div class="skill-item">Problem Solving</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section-padded">
+            <div class="container">
+                <h2 class="section-title">Educational Journey</h2>
+                <div class="education-timeline">
+                    <div class="timeline-item">
+                        <h3>B.ED ARTS</h3>
+                        <p class="institution">EGERTON UNIVERSITY</p>
+                        <span class="years">2005 &mdash; 2009</span>
+                        <p>Mathematics & Business Studies.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>KIEP SKIES Rapid skills</h3>
+                        <p class="institution"> Open University of Kenya</p>
+                        <span class="years"> 2024</span>
+                        <p>Involved learning basics in software development, cyber security, data science, entrepreneurship and soft skills.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>SOFTWARE DEVELOPMENT</h3>
+                        <p class="institution">Power Learn Africa</p>
+                        <span class="years"> 2025</span>
+                        <p>Involved learning software Engineering basics, Web Development V2, Python, database Design and Programming with SQL, Startup Building for Developers.</p>
+                    </div>
+                </div>
+                <div class="cv-download">
+                    <a href="cv/Festus Kyalo CV.pdf" download="Your_Name_CV.pdf" class="btn btn-secondary">Download Resume</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="interests" class="section-padded bg-dark">
+            <div class="container">
+                <h2 class="section-title text-light">Passions & Interests</h2>
+                <div class="interests-grid">
+                    <div class="interest-card">
+                        <h3>Frontend Innovation</h3>
+                        <p>Exploring cutting-edge technologies like CSS Grid Layouts to build immersive user interfaces.</p>
+                    </div>
+                    <div class="interest-card">
+                        <h3>Design Systems</h3>
+                        <p>Fascinated by creating scalable and consistent design systems that streamline development workflows.</p>
+                    </div>
+                    <div class="interest-card">
+                        <h3>Performance Optimization</h3>
+                        <p>Dedicated to optimizing web applications for speed and efficiency, ensuring a seamless user experience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+                    <!-- Projects -->
+  <section id="projects" class="container section reveal">
+    <h2>Projects</h2>
+    <div class="filters" role="toolbar" aria-label="Project filters">
+      <button class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" data-filter="web">Web</button>
+      <button class="chip" data-filter="data">Data</button>
+      <button class="chip" data-filter="health">Health</button>
+      <button class="chip" data-filter="agri">Agri</button>
+    </div>
+
+    <div class="gallery" id="gallery" aria-live="polite">
+      <!-- Example Project -->
+      <article class="card proj" data-tags="health web">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b" alt="Health project"></div>
+        <h3>Virtual Doctors Plaza</h3>
+        <p class="muted">Connects HIV patients’ biodata with hospitals in Kenya.</p>
+        <div class="meta"><span class="pill">Health</span><span class="pill">Web</span></div>
+      </article>
+    </div>
+  </section>
+  <!-- FAQ -->
+  <section id="faq" class="container section reveal">
+    <h2>FAQ</h2>
+    <div class="accordion">
+      <details><summary>Can I customize the theme?</summary><p class="muted">Yes, switch with the moon button.</p></details>
+      <details><summary>Is it mobile friendly?</summary><p class="muted">Yes, fully responsive layout.</p></details>
+    </div>
+  </section>
+
+        <section id="contact" class="section-padded bg-dark">
+  <div class="container">
+    <h2 class="section-title text-light">Let's Connect</h2>
+    <p class="contact-intro text-light">
+      I'm always excited to discuss new opportunities, collaborations, or simply chat about tech. Feel free to send me a message!
+    </p>
+
+    <form action="#" method="POST" class="contact-form">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required placeholder="Your Full Name">
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+      </div>
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="Project Inquiry, Hello, etc.">
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="7" required placeholder="Tell me about your project or what you have in mind..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-submit">Send Message</button>
+    </form>
+
+    <!-- WhatsApp Contact Button -->
+    <div style="margin-top: 20px;">
+      <a href="https://wa.me/254710694981" class="btn btn-secondary" target="_blank" style="background-color: #25D366; color: white; padding: 10px 20px; border-radius: 6px; display: inline-block; text-decoration: none; font-weight: bold;">
+        <i class="fab fa-whatsapp" style="margin-right: 8px;"></i> Chat on WhatsApp: 0710 694 981
+      </a>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Festus Kyalo. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/festus-kyalo-mutua-11137530b" target="_blank" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/festuskyalomutua" target="_blank" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100001414701510" style="background-color: blue;" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://x.com/festus69020" target="_blank" aria-label="Twitter Profile">
+  <i class="fab fa-twitter" style="font-size: 24px; color: #1DA1F2;"></i>
+</a>
+            </div>
+        </div>
+    </footer>
+    
+    <button class="backtop" id="backTop" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

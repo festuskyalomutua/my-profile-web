@@ -1,0 +1,11 @@
+{
+  "name": "my-profile-website",
+  "version": "1.0.0",
+  "description": "A responsive, interactive, and comprehensive personal profile website.",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo 'Open index.html in your browser.'"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
